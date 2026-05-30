@@ -1,0 +1,373 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|c:\\users\\usu32\\source\\repos\\excepcion\\controldeequipaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:controldeequipaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|C:\\Users\\Usu32\\source\\repos\\Excepcion\\inventariodeproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:inventariodeproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|C:\\Users\\Usu32\\source\\repos\\Excepcion\\registrodecreditos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:registrodecreditos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|C:\\Users\\Usu32\\source\\repos\\Excepcion\\registrodeestudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:registrodeestudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|C:\\Users\\Usu32\\source\\repos\\Excepcion\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|c:\\users\\usu32\\source\\repos\\excepcion\\registrodeestudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:registrodeestudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|c:\\users\\usu32\\source\\repos\\excepcion\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|c:\\users\\usu32\\source\\repos\\excepcion\\pasajero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:pasajero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|c:\\users\\usu32\\source\\repos\\excepcion\\equipaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:equipaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|c:\\users\\usu32\\source\\repos\\excepcion\\controldeequipaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:controldeequipaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|c:\\users\\usu32\\source\\repos\\excepcion\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|c:\\users\\usu32\\source\\repos\\excepcion\\inventariodeproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:inventariodeproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|C:\\Users\\Usu32\\source\\repos\\Excepcion\\ventadeboletos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:ventadeboletos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|c:\\users\\usu32\\source\\repos\\excepcion\\ventadeboletos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:ventadeboletos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|c:\\users\\usu32\\source\\repos\\excepcion\\registrodecreditos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:registrodecreditos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|c:\\users\\usu32\\source\\repos\\excepcion\\materia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:materia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|c:\\users\\usu32\\source\\repos\\excepcion\\curso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:curso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|c:\\users\\usu32\\source\\repos\\excepcion\\boletovip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:boletovip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|c:\\users\\usu32\\source\\repos\\excepcion\\boleto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:boleto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|c:\\users\\usu32\\source\\repos\\excepcion\\percedero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:percedero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|c:\\users\\usu32\\source\\repos\\excepcion\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|c:\\users\\usu32\\source\\repos\\excepcion\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{450E5E30-69C9-DDCE-DE0B-F46F66983B24}|Excepcion.csproj|solutionrelative:persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegistroDeEstudiantes.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\RegistroDeEstudiantes.cs",
+              "RelativeDocumentMoniker": "RegistroDeEstudiantes.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\RegistroDeEstudiantes.cs [Dise\u00F1o]",
+              "RelativeToolTip": "RegistroDeEstudiantes.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:54:51.562Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegistroDeCreditos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\RegistroDeCreditos.cs",
+              "RelativeDocumentMoniker": "RegistroDeCreditos.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\RegistroDeCreditos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "RegistroDeCreditos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T01:25:03.564Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VentaDeBoletos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\VentaDeBoletos.cs",
+              "RelativeDocumentMoniker": "VentaDeBoletos.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\VentaDeBoletos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "VentaDeBoletos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T20:08:03.606Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InventarioDeProductos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\InventarioDeProductos.cs",
+              "RelativeDocumentMoniker": "InventarioDeProductos.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\InventarioDeProductos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "InventarioDeProductos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T20:08:25.618Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Menu.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Menu.cs",
+              "RelativeDocumentMoniker": "Menu.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Menu.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Menu.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T20:09:47.754Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ControlDeEquipaje.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\ControlDeEquipaje.cs",
+              "RelativeDocumentMoniker": "ControlDeEquipaje.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\ControlDeEquipaje.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ControlDeEquipaje.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T21:11:25.719Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ControlDeEquipaje.cs",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\ControlDeEquipaje.cs",
+              "RelativeDocumentMoniker": "ControlDeEquipaje.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\ControlDeEquipaje.cs",
+              "RelativeToolTip": "ControlDeEquipaje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T21:21:12.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Equipaje.cs",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Equipaje.cs",
+              "RelativeDocumentMoniker": "Equipaje.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Equipaje.cs",
+              "RelativeToolTip": "Equipaje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T21:09:34.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Pasajero.cs",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Pasajero.cs",
+              "RelativeDocumentMoniker": "Pasajero.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Pasajero.cs",
+              "RelativeToolTip": "Pasajero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T21:08:38.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InventarioDeProductos.cs",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\InventarioDeProductos.cs",
+              "RelativeDocumentMoniker": "InventarioDeProductos.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\InventarioDeProductos.cs",
+              "RelativeToolTip": "InventarioDeProductos.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T20:55:57.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Menu.cs",
+              "RelativeDocumentMoniker": "Menu.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Menu.cs",
+              "RelativeToolTip": "Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:54:19.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RegistroDeCreditos.cs",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\RegistroDeCreditos.cs",
+              "RelativeDocumentMoniker": "RegistroDeCreditos.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\RegistroDeCreditos.cs",
+              "RelativeToolTip": "RegistroDeCreditos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T13:18:34.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Curso.cs",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Curso.cs",
+              "RelativeDocumentMoniker": "Curso.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Curso.cs",
+              "RelativeToolTip": "Curso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T13:10:28.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Materia.cs",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Materia.cs",
+              "RelativeDocumentMoniker": "Materia.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Materia.cs",
+              "RelativeToolTip": "Materia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T13:07:54.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "VentaDeBoletos.cs",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\VentaDeBoletos.cs",
+              "RelativeDocumentMoniker": "VentaDeBoletos.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\VentaDeBoletos.cs",
+              "RelativeToolTip": "VentaDeBoletos.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:53:15.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BoletoVip.cs",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\BoletoVip.cs",
+              "RelativeDocumentMoniker": "BoletoVip.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\BoletoVip.cs",
+              "RelativeToolTip": "BoletoVip.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:45:32.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Boleto.cs",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Boleto.cs",
+              "RelativeDocumentMoniker": "Boleto.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Boleto.cs",
+              "RelativeToolTip": "Boleto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:44:36.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Percedero.cs",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Percedero.cs",
+              "RelativeDocumentMoniker": "Percedero.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Percedero.cs",
+              "RelativeToolTip": "Percedero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:29:40.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Producto.cs",
+              "RelativeDocumentMoniker": "Producto.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Producto.cs",
+              "RelativeToolTip": "Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:27:53.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegistroDeEstudiantes.cs",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\RegistroDeEstudiantes.cs",
+              "RelativeDocumentMoniker": "RegistroDeEstudiantes.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\RegistroDeEstudiantes.cs",
+              "RelativeToolTip": "RegistroDeEstudiantes.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwCAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:10:29.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Estudiante.cs",
+              "RelativeDocumentMoniker": "Estudiante.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Estudiante.cs",
+              "RelativeToolTip": "Estudiante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:04:28.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Persona.cs",
+              "RelativeDocumentMoniker": "Persona.cs",
+              "ToolTip": "C:\\Users\\Usu32\\source\\repos\\Excepcion\\Persona.cs",
+              "RelativeToolTip": "Persona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:03:09.356Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.lubiasystem.menuexcepciones.controller.MenuController">
+   <children>
+      <Label layoutX="161.0" layoutY="14.0" text="CONTROL PANEL">
+         <font>
+            <Font name="Niagara Engraved" size="72.0" />
+         </font>
+      </Label>
+      <Button layoutX="238.0" layoutY="285.0" mnemonicParsing="false" onAction="#onStudentRegistration" text="Student Registration" />
+      <Button layoutX="342.0" layoutY="217.0" mnemonicParsing="false" onAction="#onCreditRegistry" text="Credit Registry" />
+      <Button layoutX="175.0" layoutY="217.0" mnemonicParsing="false" onAction="#onTicketSales" text="Ticket Sales" />
+      <Button layoutX="334.0" layoutY="145.0" mnemonicParsing="false" onAction="#onProductInventory" text="Product Inventory" />
+      <Button layoutX="161.0" layoutY="145.0" mnemonicParsing="false" onAction="#onBaggageControl" text="Baggage Control" />
+   </children>
+</AnchorPane>
